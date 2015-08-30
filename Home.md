@@ -1,1 +1,3 @@
-Welcome to the itemsets wiki!
+Here is technical documentation about GG Itemsets Project.
+
+
