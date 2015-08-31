@@ -24,4 +24,4 @@ public void init()
 { type = "custom";    
 map = "any"; }   
   
-and getters and setters
+and getters and setters.
