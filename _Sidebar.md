@@ -3,7 +3,7 @@
 * Classes
     * [Archive](Class_Archive)
     * [Block](Class_Block)
-    * [Champion](Champion)
+    * [Champion](Class_Champion)
     * [ChampionDetail](Class_ChampionDetail)
     * [DNDView](Class_DNDView)
     * [Item](Class_Item)
