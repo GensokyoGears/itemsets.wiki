@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Used Technologies](Technologies)
+* [How to Install](How to Install)
 * Classes
     * [Archive](Class_Archive)
     * [Block](Class_Block)
