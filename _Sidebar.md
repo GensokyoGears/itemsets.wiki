@@ -9,7 +9,6 @@
     * [Item](Item)
     * [ItemSet](ItemSet)
     * [ItemSetDetail](ItemSetDetail)  
-
     * [DataExtractor](DataExtractor)
     * [GlobalConfig](GlobalConfig)
 * [Composites](Composites)
