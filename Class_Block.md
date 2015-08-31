@@ -19,5 +19,6 @@ this.minSummonerLevel = minSummonerLevel;
 this.maxSummonerLevel = maxSummonerLevel;     
 this.showIfSummonerSpell = showIfSummonerSpell;     
 this.hideIfSummonerSpell = hideIfSummonerSpell;     
-this.items = items; }     
+this.items = items; }  
+      
 and of course getters and setters.    
