@@ -8,7 +8,8 @@
     * [DNDView](DNDView)
     * [Item](Item)
     * [ItemSet](ItemSet)
-    * [ItemSetDetail](ItemSetDetail)
+    * [ItemSetDetail](ItemSetDetail)  
+
     * [DataExtractor](DataExtractor)
     * [GlobalConfig](GlobalConfig)
 * [Composites](Composites)
