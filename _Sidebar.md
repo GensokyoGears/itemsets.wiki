@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](Home)
 * [Used Technologies](Technologies)
 * Classes
     * Archive
