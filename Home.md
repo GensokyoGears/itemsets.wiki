@@ -88,3 +88,39 @@ public void init() {
     	map = "any";
     }
 and getters and setters
+
+1.1.4 DNDView.java
+This is the mair class used for creating the Item Sets
+We are declaring the following elements:
+private List<Item> item;
+private List<Item> droppedItems;
+private List<List> submitedItems;
+private List<Item> allItems;
+private Item selectedItem;
+private List<Block> blockList;
+public ItemSet itemSet;
+public Block block;
+ArrayList<Champion> championList;
+String search;
+String username;
+public Integer selectedChampion;
+
+next we have the init() function:
+The first part of the function inserts default values into the variables.
+The second part (in the try{}), is used to fill our championList from the database.
+
+select function is used to filter items visible when creating the Item Set.
+
+submitItemSet function inserts the created Item Set into the itemsets table in our database.
+
+createJson function checks if all required fields are filled and then (if everything is ok) it creates the item set .json file form submited blocks and data. It also initializes the submitItemSet function and initiates the download of the .json file.
+
+onItemDrop function adds items to the blocks itemlist that are dragged and dropped into the block, when creating the Item Set.
+
+submitBlock function checks if all required information in current block are filled, and then it adds this new block int the submited block list.
+
+deleteItem function deletes the item form the current block.
+
+deleteBlock function deletes a block from the submited block list.
+
+showMessage function is a function that displays messages for the user.
