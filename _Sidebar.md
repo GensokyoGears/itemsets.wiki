@@ -9,7 +9,6 @@
     * Item
     * ItemSet
     * ItemSetDetail
-    --
     * DataExtractor
     * GlobalConfig
 * Composites
