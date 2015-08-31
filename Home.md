@@ -1,3 +1,10 @@
 Here is technical documentation about GG Itemsets Project.
 
 
+123123123213
+123123123123123
+12312312312
+
+3123123123
+3123123213
+12312312321
