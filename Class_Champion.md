@@ -8,4 +8,4 @@ String splash;
 String loading;   
 String image;   
     
-and getters and setters
+and getters and setters.
